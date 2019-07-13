@@ -1,12 +1,12 @@
-# Cozmo on MacOS
+
 Host Anki Cozmo on remo.tv
 
-##Pre-setup
+## Pre-setup
 ### Install socketIO-client for python3
 ```sh
 python3 -m pip install socketIO-client configparser
 ```
-##Setup instructions
+## Setup instructions
 Setup the Cozmo SDK on your computer using their instructions:
 * http://cozmosdk.anki.com/docs/initial.html#installation
 
