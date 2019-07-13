@@ -64,7 +64,7 @@ A proper method for changing controls is not yet implemented. You can send a `PO
       { "label": "WufWuf",       "hot_key": "6", "command": "6" },
       { "label": "LookUp",       "hot_key": "7", "command": "7" },
       { "label": "Excite",       "hot_key": "8", "command": "8" },
-      { "label": "BackUp",       "hot_key": "9", "command": "9" },d
+      { "label": "BackUp",       "hot_key": "9", "command": "9" },
       { "label": "Hello",        "hot_key": "",  "command": "sayhi" },
       { "label": "Watch This",   "hot_key": "",  "command": "saywatch" },
       { "label": "Love You",     "hot_key": "",  "command": "saylove" },
