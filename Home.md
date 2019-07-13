@@ -1,3 +1,3 @@
 Welcome to the controller wiki!
 
-<insert Geocities underconstruction clipart here>
+\<insert Geocities underconstruction clipart here\>
