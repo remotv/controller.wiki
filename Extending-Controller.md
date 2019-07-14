@@ -106,6 +106,33 @@ The `move()` function has a command interpreter similar to the one in the hardwa
 
 This is very similar to extending existing hardware as outlined above. Except that where extending hardware involves adding new functions, extending TTS is more about modifying the way messages are handled.
 
-When the `custom_tts` option in the `misc` section of controller.conf
+When the `custom_tts` option in the `misc` section of controller.conf is set to true, the controller will look for a file named `tts_custom.py` in the tts directory. If that file exists, it will load that instead of the file relating to the tts type specified in controller.conf.
 
-# I'm not done yet I just have to leave for a few hours and don't want to lose this.
+In this way, ixisting tts functions can be modified and extended, or entirely replaced. Though if you are replacing functions entirely, you may be better of creating a new tts type instead.
+
+The `tts_custom.py` file needs to have the same two functions, as outline for new tts above, but in order to extend functionality there is a slight difference.
+
+```python
+import mod_utils
+module = None
+
+def setup(robot_config):
+  # Your custom setup code goes here
+
+  # This code calls the default setup function for your tts.
+  # global module
+  module = mod_utils.import_module('tts', robot_config.get('tts', 'type'))
+  module.setup(robot_config)
+
+def say(*args):
+  message = args[0]
+  # Your custom tts interpreter code goes here
+
+  module.say(message, args[1])
+```
+
+The `setup()` function includes code to import the hardware controller you are extending into `module`. It also calls the setup function for that module.
+
+The `say()` function should modify the message or tts function before calling, the `say` ommand from the tts module, to handle the actual text conversion to soud.
+
+More features will be added as the code is ported over to remo.tv.
