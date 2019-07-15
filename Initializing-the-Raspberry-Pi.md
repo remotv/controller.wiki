@@ -37,7 +37,7 @@ sudo raspi-config
 ![](https://i.imgur.com/bvLXZ0n.png)
 6. Exit `raspi-config`. Use your right arrow key to move and select `<Back>`, hit enter. Then do the same to select the `<Finish>` button.
 
-If you're using WiFi the address will be listed in `eth0` as `inet` and will look either like `192.168.XXX.XXX` or `10.0.XXX.XXX`. If you're using wifi look for the same information under `wlan0`.
+If you're using an Ethernet cable, the address will be listed in `eth0` as `inet` and will look either like `192.168.XXX.XXX` or `10.0.XXX.XXX`. If you're using wifi look for the same information under `wlan0`.
 ## 5. Update before continuing
 The image you downloaded doesn't have the most up to date software packages. To get the ones we need, run the following:
 ```sh
