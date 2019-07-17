@@ -67,7 +67,7 @@ void loop() {
             break;
         }
         break;
-      default: 
+      default:
         break;
     }
   }
@@ -116,3 +116,26 @@ int threshold(int val) {
   return val;
 }
 ```
+
+# Controller Configuration
+
+I use an old raspicam module, and no microphone.
+
+```
+sudo raspi-config
+```
+
+`Interfacing Options -> Camera -> Enable` \*
+
+\* _sometimes this didn't work for me and I'd have to do [this](https://github.com/remotv/controller/wiki/Raspberry-Pi-Camera-Module#a-note-on-the-raspi-cam-module)._
+
+For audio feedback I used a loopback device.
+
+```sh
+sudo modprobe snd-aloop
+sudo echo 'snd-aloop' >> /etc/modules
+```
+
+For the current session, the device will show up as card 1, but after a reboot it'll show up as card 0.
+
+I set my microphone device to `0,0` and my speaker device to `0,1`.
