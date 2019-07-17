@@ -8,11 +8,14 @@
 
 # Hardware Support
 
+- [Custom Hardware](https://github.com/remotv/controller/wiki/Extending-Controller#adding-new-hardware-support)
+- [Raspberry Pi Camera Module](https://github.com/remotv/controller/wiki/Raspberry-Pi-Camera-Module)
+
+## Motor controllers
 - [Adafruit Motor Hat](https://github.com/remotv/controller/wiki/Adafruit-Motor-Hat)
 - [Adafruit PWM / Servo Hat](https://github.com/remotv/controller/wiki/Adafruit-PWM-Servo-Hat)
 - [Anki Cozmo on MacOS/Linux](https://github.com/remotv/controller/wiki/Anki-Cozmo-on-MacOS-Linux)
 - [Anki Cozmo on Windows](https://github.com/remotv/controller/wiki/Anki-Cozmo-on-Windows)
-- [Custom Hardware](https://github.com/remotv/controller/wiki/Extending-Controller#adding-new-hardware-support)
 - [Cytron MDD10 10 Amp Motor Driver](https://github.com/remotv/controller/wiki/Cytron-MDD10-10-Amp-Motor-Driver)
 - [GoPiGo2](https://github.com/remotv/controller/wiki/GoPiGo2)
 - [GoPiGo3](https://github.com/remotv/controller/wiki/GoPiGo3)
@@ -44,4 +47,5 @@
 
 # Advanced
 
+- [Chat Commands](https://github.com/remotv/controller/wiki/Chat-Commands)
 - [Extending Controller](https://github.com/remotv/controller/wiki/Extending-Controller)
