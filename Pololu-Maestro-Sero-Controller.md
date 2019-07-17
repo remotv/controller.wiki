@@ -1,0 +1,1 @@
+Install [Maestro Servo Controller Library](https://github.com/FRC4564/Maestro) into the `hardware/` directory of the controller.
