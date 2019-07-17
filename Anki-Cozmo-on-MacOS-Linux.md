@@ -18,6 +18,9 @@ Edit `controller.conf`
 * Save file as controller.conf
 
 ## Install ffmpeg:
+ffmpeg should already be installed on Linux if you've followed the base installation instructions.
+
+MacOS:
 ```sh
 brew install ffmpeg
 ```

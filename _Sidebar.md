@@ -10,7 +10,7 @@
 
 - [Adafruit Motor Hat]()
 - [Adafruit PWM / Servo Hat]()
-- [Anki Cozmo on MacOS/Linux](https://github.com/remotv/controller/wiki/Anki-Cozmo-on-MacOS)
+- [Anki Cozmo on MacOS/Linux](https://github.com/remotv/controller/wiki/Anki-Cozmo-on-MacOS-Linux)
 - [Anki Cozmo on Windows](https://github.com/remotv/controller/wiki/Anki-Cozmo-on-Windows)
 - [Custom Hardware](https://github.com/remotv/controller/wiki/Extending-Controller#adding-new-hardware-support)
 - [Cytron MDD10 10 Amp Motor Driver]()
