@@ -174,6 +174,6 @@ Once you have all the motors working, it is time to correct any polarity issues 
 
 Once all the wheels are spinning in the correct direction, you should take it for a test drive around the area you intend to let it explore. This is to test for any obstacles or encumbrances that may interfere with the robots operation.
 
-Congratulations, you are now a Remocaster on remo.tv. Grab your self some Pepsi and a plate of sketti with John Madden, as you are now live on the internet with a telepresence robot controlled by people from all over the glove.
+Congratulations, you are now a Remocaster on remo.tv. Grab your self some Pepsi and a plate of sketti with John Madden, as you are now live on the internet with a telepresence robot controlled by people from all over the globe.
 
 _Written by S.A. Youngblood (Chad (@BigScot#5715)), adapted for remo by Bryan Morrison (@skeeter\_mcbee#0420)._
