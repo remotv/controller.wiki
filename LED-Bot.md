@@ -5,7 +5,7 @@ LED bot is the little diode that could.
 The following hardware is required to make an accurate clone of LED bot.
 
 - Raspberry Pi 3b or above.
-- Arduino with at least 1 serial port, capable of delivering 80 mA throw 3 PWM pins. I used an Uno Rev 3.
+- Arduino with at least 1 serial port, capable of delivering 80 mA through 3 PWM pins. I used an Uno Rev 3.
 - Breadboard
 - RGB LED
 - Resistors
