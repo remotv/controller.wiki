@@ -40,12 +40,13 @@ The RasPi will need the following things installed so it can talk to your motors
    ```
 
 2. Configure the `[robot]` section
-   | Variable | Default Value | Description |
-   | ---------------- | ------------------ | ----------- |
-   | `owner` | `YourRemoUsername` | The username you have registered on remo.tv |
-   | `robot_key` | `YourRobotAPIKey` | The API key for your robot that you made on the site. |
-   | `turn_delay` | `0.4` | Only used by the `motor_hat` and `mdd10`. This changes how long your bot drives for. I suggest you leave this at the default value until after your bot is moving. |
-   | `straight_delay` | `0.5` | Only used by the `motor_hat` and `mdd10`. This changes how long your bot drives for. I suggest you leave this at the default value until after your bot is moving. |
+
+   | Variable         | Default Value      | Description                                                                                                                                                        |
+   | ---------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+   | `owner`          | `YourRemoUsername` | The username you have registered on remo.tv                                                                                                                        |
+   | `robot_key`      | `YourRobotAPIKey`  | The API key for your robot that you made on the site.                                                                                                              |
+   | `turn_delay`     | `0.4`              | Only used by the `motor_hat` and `mdd10`. This changes how long your bot drives for. I suggest you leave this at the default value until after your bot is moving. |
+   | `straight_delay` | `0.5`              | Only used by the `motor_hat` and `mdd10`. This changes how long your bot drives for. I suggest you leave this at the default value until after your bot is moving. |
 
    - `type` should be the hardware type for the motor controller of your bot. Available types are currently
      - [`adafruit_pwm`](https://github.com/remotv/controller/wiki/Adafruit-PWM-Servo-Hat)
@@ -68,30 +69,33 @@ The RasPi will need the following things installed so it can talk to your motors
    - Configure your hardware section. Each type can have their own section in the controller. Look through the file for a section named the same as your hardware controller. If the section exists, read through it and ajust the variables as required.
 
 3. Configure the `[camera]` section.
-   | Variable | Default Value | Description |
-   | -------- | ------------- | ----------- |
-   | `no_camera` | `false` | This allows the camera to be disabled|
-   | `no_mic` | `false` | This allows the microphone to be disabled |
-   | `type` | `ffmpeg` | This sets the audio/video handler to use. Currently only `ffmpeg` and `ffmpeg-arecord` are supported. |
-   | `x_res` | `768` | Sets the resolution for the `x` axis |
-   | `y_res` | `432` | Sets the resolution for the `y` axis |
-   | `camera_device` | `/dev/video0` | Sets the device name for the camera |
-   | `mic_num` | `1,0` | Sets the audio hardware number for the microphone |
-   | `mic_device` | | The name of the microphone for if the hardware number keeps changing |
+
+   | Variable        | Default Value | Description                                                                                           |
+   | --------------- | ------------- | ----------------------------------------------------------------------------------------------------- |
+   | `no_camera`     | `false`       | This allows the camera to be disabled                                                                 |
+   | `no_mic`        | `false`       | This allows the microphone to be disabled                                                             |
+   | `type`          | `ffmpeg`      | This sets the audio/video handler to use. Currently only `ffmpeg` and `ffmpeg-arecord` are supported. |
+   | `x_res`         | `768`         | Sets the resolution for the `x` axis                                                                  |
+   | `y_res`         | `432`         | Sets the resolution for the `y` axis                                                                  |
+   | `camera_device` | `/dev/video0` | Sets the device name for the camera                                                                   |
+   | `mic_num`       | `1,0`         | Sets the audio hardware number for the microphone                                                     |
+   | `mic_device`    |               | The name of the microphone for if the hardware number keeps changing                                  |
 
 4. Configure the `[tts]` section
-   | Variable | Default Value | Description |
-   | --- | --- | --- |
-   | `type` | `espeak` | See the list below |
-   | `tts_volume` | `80` | This is the volume level you want your bot to start with |
-   | `anon_tts` | `true` | This allows you to enable or disable anonymous users from accessing your bots TTS features |
-   | `filter_url_tts` | `true` | This option allows URLs pasted into chat to be blocked from the TTS function |
-   | `ext_chat` | `true` | This enables or disables the extended chat functions |
-   | `speaker_num` | `1,0` | This is the ALSA hardware number for your Pi. 0 is the first sound card that should work for most bots. |
-   | `speaker_device` | | This is the name of your device is the hardware number keeps changing. |
-   | `boot_message` | `ok` | This is a list of phrases your bot can say when it's ready to move, separated by commas. |
-   | `delay_tts` | `false` | This enables or disables delaying messages being spoken. Messages that are deleted while waiting will not be spoken over TTS. |
-   | `delay` | `10` | Time in seconds to delay the TTS function. |
+
+   | Variable         | Default Value | Description                                                                                                                   |
+   | ---------------- | ------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+   | `type`           | `espeak`      | See the list below                                                                                                            |
+   | `tts_volume`     | `80`          | This is the volume level you want your bot to start with                                                                      |
+   | `anon_tts`       | `true`        | This allows you to enable or disable anonymous users from accessing your bots TTS features                                    |
+   | `filter_url_tts` | `true`        | This option allows URLs pasted into chat to be blocked from the TTS function                                                  |
+   | `ext_chat`       | `true`        | This enables or disables the extended chat functions                                                                          |
+   | `speaker_num`    | `1,0`         | This is the ALSA hardware number for your Pi. 0 is the first sound card that should work for most bots.                       |
+   | `speaker_device` |               | This is the name of your device is the hardware number keeps changing.                                                        |
+   | `boot_message`   | `ok`          | This is a list of phrases your bot can say when it's ready to move, separated by commas.                                      |
+   | `delay_tts`      | `false`       | This enables or disables delaying messages being spoken. Messages that are deleted while waiting will not be spoken over TTS. |
+   | `delay`          | `10`          | Time in seconds to delay the TTS function.                                                                                    |
+
    - `type` supports:
      - [`espeak`](https://github.com/remotv/controller/wiki/espeak)
      - [`festival`](https://github.com/remotv/controller/wiki/festival)
@@ -183,6 +187,5 @@ The following hardware is supported
 - [Pololu DRV8835 Dual Motor Driver](https://github.com/remotv/controller/wiki/Pololu-DRV8835-Dual-Motor-Driver)
 
 Missing something? You can add it, open source! Instructions for adding new hardware can be found [here](https://github.com/remotv/controller/wiki/Extending-Controller).
-
 
 # Check out the rest of the wiki for more information on your chosen TTS, Video controller, and hardware controller.
