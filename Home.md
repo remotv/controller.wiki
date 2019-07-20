@@ -45,7 +45,7 @@ The RasPi will need the following things installed so it can talk to your motors
    | ---------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
    | `owner`          | `YourRemoUsername` | The username you have registered on remo.tv                                                                                                                        |
    | `robot_key`      | `YourRobotAPIKey`  | The API key for your robot that you made on the site.                                                                                                              |
-   | `channel` | | | The name of the channel you want the robot to join. This is optional. If the named channel cannot be found, the robot will join the first channel. |
+   | `channel` | | The name of the channel you want the robot to join. This is optional. If the named channel cannot be found, the robot will join the first channel. |
    | `turn_delay`     | `0.4`              | Only used by the `motor_hat` and `mdd10`. This changes how long your bot drives for. I suggest you leave this at the default value until after your bot is moving. |
    | `straight_delay` | `0.5`              | Only used by the `motor_hat` and `mdd10`. This changes how long your bot drives for. I suggest you leave this at the default value until after your bot is moving. |
    
