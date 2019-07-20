@@ -5,13 +5,13 @@
 - [Initializing the Raspberry Pi](Initializing-the-Raspberry-Pi)
 - [Optional Guided Installation Script](Optional-Guided-Installation-Script)
 
-
 # Hardware Support
 
 - [Custom Hardware](Extending-Controller#adding-new-hardware-support)
 - [Raspberry Pi Camera Module](Raspberry-Pi-Camera-Module)
 
 ## Motor controllers
+
 - [Adafruit Motor Hat](Adafruit-Motor-Hat)
 - [Adafruit PWM / Servo Hat](Adafruit-PWM-Servo-Hat)
 - [Anki Cozmo on MacOS/Linux](Anki-Cozmo-on-MacOS-Linux)
@@ -32,18 +32,18 @@
 
 # Video
 
-- [FFMPEG]()
-- [FFMPEG-arecord]()
+- [FFMPEG](FFMPEG)
+- [FFMPEG-arecord](FFMPEG-arecord)
 
 # Text To Speech
 
-- [Amazon Polly]()
+- [Amazon Polly](Amazon-Polly)
 - [Custom TTS](Extending-Controller#adding-new-tts-support)
-- [Cozmo]()
-- [espeak]()
-- [festival]()
+- [Cozmo](Cozmo-TTS)
+- [espeak](espeak)
+- [festival](festival)
 - [Google Cloud](Google-Cloud-Text-To-Speech-API)
-- [Pico]()
+- [Pico](Pico)
 
 # Advanced
 
