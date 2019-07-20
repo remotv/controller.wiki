@@ -2,11 +2,11 @@
 
 ## Basic Setup
 
-If this is your first time working with a Raspberry Pi or Linux, we recommend following our [initialization tutorial](https://github.com/remotv/controller/wiki/Initializing-the-Raspberry-Pi) to get started.
+If this is your first time working with a Raspberry Pi or Linux, we recommend following our [initialization tutorial](Initializing-the-Raspberry-Pi) to get started.
 
 ## Installing remotv control scripts on a Raspberry Pi
 
-If doing things manually isn't your style, we made an [optional guided installation](https://github.com/remotv/controller/wiki/Optional-Guided-Installation-Script) script that handles mostly everything for you.
+If doing things manually isn't your style, we made an [optional guided installation](Optional-Guided-Installation-Script) script that handles mostly everything for you.
 
 The RasPi will need the following things installed so it can talk to your motors and talk to the internet. Make sure you don't get any errors in the console when doing the step below. If you have an issue, you can run this line again, that will usually fix it!
 
@@ -51,23 +51,23 @@ The RasPi will need the following things installed so it can talk to your motors
    
 
    - `type` should be the hardware type for the motor controller of your bot. Available types are currently
-     - [`adafruit_pwm`](https://github.com/remotv/controller/wiki/Adafruit-PWM-Servo-Hat)
-     - [`cozmo`](https://github.com/remotv/controller/wiki/Anki-Cozmo-on-Windows)
-     - [`gopigo2`](https://github.com/remotv/controller/wiki/GoPiGo2)
-     - [`gopigo3`](https://github.com/remotv/controller/wiki/GoPiGo3)
-     - [`l298n`](https://github.com/remotv/controller/wiki/L298N-Dual-Motor-Driver)
-     - [`maestro-serv`](https://github.com/remotv/controller/wiki/Pololu-Maestro-Servo-Controller)
-     - [`max7219`](https://github.com/remotv/controller/wiki/MAX7219-SPI-LED-Driver)
-     - [`mc33926`](https://github.com/remotv/controller/wiki/Pololu-Dual-MC33926-Motor-Driver)
-     - [`mdd10`](https://github.com/remotv/controller/wiki/Cytron-MDD10-10-Amp-Motor-Driver)
-     - [`motor_hat`](https://github.com/remotv/controller/wiki/Adafruit-Motor-Hat)
-     - [`motozero`](https://github.com/remotv/controller/wiki/Motozero-4-Motor-Controller)
+     - [`adafruit_pwm`](/Adafruit-PWM-Servo-Hat)
+     - [`cozmo`](/Anki-Cozmo-on-Windows)
+     - [`gopigo2`](/GoPiGo2)
+     - [`gopigo3`](/GoPiGo3)
+     - [`l298n`](/L298N-Dual-Motor-Driver)
+     - [`maestro-serv`](/Pololu-Maestro-Servo-Controller)
+     - [`max7219`](/MAX7219-SPI-LED-Driver)
+     - [`mc33926`](/Pololu-Dual-MC33926-Motor-Driver)
+     - [`mdd10`](/Cytron-MDD10-10-Amp-Motor-Driver)
+     - [`motor_hat`](/Adafruit-Motor-Hat)
+     - [`motozero`](/Motozero-4-Motor-Controller)
      - [`none`]()
-     - [`owi_arm`](https://github.com/remotv/controller/wiki/OWI-535-Robotic-Arm)
-     - [`pololu`](https://github.com/remotv/controller/wiki/Pololu-DRV8835-Dual-Motor-Driver)
-     - [`serial_board`](https://github.com/remotv/controller/wiki/Serial-Based-Controllers)
+     - [`owi_arm`](/OWI-535-Robotic-Arm)
+     - [`pololu`](/Pololu-DRV8835-Dual-Motor-Driver)
+     - [`serial_board`](/Serial-Based-Controllers)
      - [`telly`]()
-     - [`thunderborg`](https://github.com/remotv/controller/wiki/PiBorg-ThunderBorg-Motor-Driver)
+     - [`thunderborg`](/PiBorg-ThunderBorg-Motor-Driver)
    - Configure your hardware section. Each type can have their own section in the controller. Look through the file for a section named the same as your hardware controller. If the section exists, read through it and ajust the variables as required.
 
 3. Configure the `[camera]` section.
@@ -99,12 +99,12 @@ The RasPi will need the following things installed so it can talk to your motors
    | `delay`          | `10`          | Time in seconds to delay the TTS function.                                                                                    |
 
    - `type` supports:
-     - [`espeak`](https://github.com/remotv/controller/wiki/espeak)
-     - [`festival`](https://github.com/remotv/controller/wiki/festival)
-     - [`pico`](https://github.com/remotv/controller/wiki/pico)
-     - [`polly`](https://github.com/remotv/controller/wiki/Amazon-Polly)
-     - [`cozmo_tts`](https://github.com/remotv/controller/wiki/Cozmo-TTS)
-     - [`google_cloud`](https://github.com/remotv/controller/wiki/Google-Cloud-Text-To-Speech-API)
+     - [`espeak`](/espeak)
+     - [`festival`](/festival)
+     - [`pico`](/pico)
+     - [`polly`](/Amazon-Polly)
+     - [`cozmo_tts`](/Cozmo-TTS)
+     - [`google_cloud`](/Google-Cloud-Text-To-Speech-API)
 
 ## Setting up your `start_robot` file on the Raspberry Pi
 
@@ -171,23 +171,23 @@ The RasPi will need the following things installed so it can talk to your motors
 
 The following hardware is supported
 
-- [Adafruit Motor Hat](https://github.com/remotv/controller/wiki/Adafruit-Motor-Hat)
-- [Adafruit PWM / Servo Hat](https://github.com/remotv/controller/wiki/Adafruit-PWM-Servo-Hat)
-- [Anki Cozmo](https://github.com/remotv/controller/wiki/Anki-Cozmo-on-Windows)
-- [Cytron MDD10 10 Amp Motor Driver](https://github.com/remotv/controller/wiki/Cytron-MDD10-10-Amp-Motor-Driver)
-- [GoPiGo 2](https://github.com/remotv/controller/wiki/GoPiGo2)
-- [GoPiGo 3](https://github.com/remotv/controller/wiki/GoPiGo3)
-- [L298N Dual Motor Controller](https://github.com/remotv/controller/wiki/L298N-Dual-Motor-Driver)
-- [Pololu Maestro Servo Controller (experimental)](https://github.com/remotv/controller/wiki/Pololu-Maestro-Servo-Controller)
-- [MAX7219 SPI Led Driver](https://github.com/remotv/controller/wiki/MAX7219-SPI-LED-Driver)
-- [MotoZero 4 Motor Controller](https://github.com/remotv/controller/wiki/Motozero-4-Motor-Controller)
-- [MQTT Publish commands to a local MQTT Broker](https://github.com/remotv/controller/wiki/MQTT-Publish-Controller)
-- [OWI 535 Robotic Arm (USB controller)](https://github.com/remotv/controller/wiki/OWI-535-Robotic-Arm)
-- [Serial Based controllers (Parallaxy or Arduinos)](https://github.com/remotv/controller/wiki/Serial-Based-Controllers)
-- [PiBorg ThunderBorg Motor Driver](https://github.com/remotv/controller/wiki/PiBorg-ThunderBorg-Motor-Driver)
-- [Pololu Dual MC33926 Motor Driver (experimental)](https://github.com/remotv/controller/wiki/Pololu-Dual-MC33926-Motor-Driver)
-- [Pololu DRV8835 Dual Motor Driver](https://github.com/remotv/controller/wiki/Pololu-DRV8835-Dual-Motor-Driver)
+- [Adafruit Motor Hat](/Adafruit-Motor-Hat)
+- [Adafruit PWM / Servo Hat](/Adafruit-PWM-Servo-Hat)
+- [Anki Cozmo](/Anki-Cozmo-on-Windows)
+- [Cytron MDD10 10 Amp Motor Driver](/Cytron-MDD10-10-Amp-Motor-Driver)
+- [GoPiGo 2](/GoPiGo2)
+- [GoPiGo 3](/GoPiGo3)
+- [L298N Dual Motor Controller](/L298N-Dual-Motor-Driver)
+- [Pololu Maestro Servo Controller (experimental)](/Pololu-Maestro-Servo-Controller)
+- [MAX7219 SPI Led Driver](/MAX7219-SPI-LED-Driver)
+- [MotoZero 4 Motor Controller](/Motozero-4-Motor-Controller)
+- [MQTT Publish commands to a local MQTT Broker](/MQTT-Publish-Controller)
+- [OWI 535 Robotic Arm (USB controller)](/OWI-535-Robotic-Arm)
+- [Serial Based controllers (Parallaxy or Arduinos)](/Serial-Based-Controllers)
+- [PiBorg ThunderBorg Motor Driver](/PiBorg-ThunderBorg-Motor-Driver)
+- [Pololu Dual MC33926 Motor Driver (experimental)](/Pololu-Dual-MC33926-Motor-Driver)
+- [Pololu DRV8835 Dual Motor Driver](/Pololu-DRV8835-Dual-Motor-Driver)
 
-Missing something? You can add it, open source! Instructions for adding new hardware can be found [here](https://github.com/remotv/controller/wiki/Extending-Controller).
+Missing something? You can add it, open source! Instructions for adding new hardware can be found [here](/Extending-Controller).
 
 # Check out the rest of the wiki for more information on your chosen TTS, Video controller, and hardware controller.
