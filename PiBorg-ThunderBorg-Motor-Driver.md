@@ -34,6 +34,8 @@ The files you got from the internet can now be deleted if you so choose.
 # Configuration
 There's really not a whole lot to configure. Almost everything is handled for us by the library. `controller.conf` only has a few settings.
 
-- `left_motor_max [0.0 - 1.0]` - Maximum forward speed for the left motor.
-- `right_motor_max [0.0 - 1.0]` - Maximum forward speed for the right motor.
-- `sleep_time` Time in milliseconds to move for each command.
+| Variable          | Default value | Description                                                           | 
+| ----------------- | ------------- | --------------------------------------------------------------------- |
+| `left_motor_max`  | `1.0`         | Maximum forward speed of the left motor. Ranges from `0.0` to `1.0`.  |
+| `right_motor_max` | `1.0`         | Maximum forward speed of the right motor. Ranges from `0.0` to `1.0`. |
+| `sleep_time`      | `0.4`         | Time in milliseconds to move for each command.                        |

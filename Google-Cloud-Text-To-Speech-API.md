@@ -58,7 +58,7 @@ python -m pip install --upgrade google-cloud-texttospeech
 
 Here's a list of all the options
 
-| Name                  | Default Value     | Description                                                                                                                                                                                                                                                     |
+| Variable                  | Default Value     | Description                                                                                                                                                                                                                                                     |
 | --------------------- | ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `ssml_enabled`        | `False`           | SSML, or [Speech Synthesis Markup Language](https://developers.google.com/actions/reference/ssml) gives you more control over how the text is said, bleep things, or inject audio into the text. It's set to false by default because it can be readily abused. |
 | `key_file`            |                   | The JSON key needed to authorize the robot to use the API.                                                                                                                                                                                                      |
