@@ -54,5 +54,14 @@ python -m pip install --upgrade google-cloud-texttospeech
 1. In controller.conf, set your tts `type` to `google_cloud`.
 2. Choose a voice from [this list](https://cloud.google.com/text-to-speech/docs/voices). Make the following changes in the `[google_cloud]` section of `controller.conf`.
 3. Set `key_file` to the full path of your key file. (i.e. `/home/pi/googlecloudkey.json`)
-4. Set the `language_code` to the language code of the voice you want to use. It needs to match the one in the voice you want to use. (i.e. `en-US`)
 5. Set `voice` to the name of the voice you want to use. It needs to have a matching language code on the front. (i.e. `en-US-Wavenet-A`)
+
+Here's a list of all the options
+
+| Name | Default Value | Description |
+| --- | --- | --- |
+|  `ssml_enabled` | `False` | SSML, or [Speech Synthesis Markup Language](https://developers.google.com/actions/reference/ssml) gives you more control over how the text is said, bleep things, or inject audio into the text. It's set to false by default because it can be readily abused. |
+| `key_file` | | The JSON key needed to authorize the robot to use the API. |
+| `voice` | `en-US-Wavenet-A` | What voice you want to use. A script to show the list of supported voices is available in the `optional` directory. |
+| `voice_pitch` | `0.0` | Pitch changes the pitch of the voice. It can be between `-20.0` and `20.0`. |
+| `voice_speaking_rate` | `1.0` | Speaking rate changes the speed at which the voice talks at. It can be between `0.25` and `4.0`.
