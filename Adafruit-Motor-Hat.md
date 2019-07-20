@@ -22,13 +22,13 @@ In fact, **you can even stack multiple Motor HATs**, up to 32 of them, for contr
 
 # Installing the software
 
-Adafruit's written a handy CircuitPython library for the DC Motor and stepper Pi Hat Kit called [Adafruit CircuitPython MotorKit](https://github.com/adafruit/Adafruit_CircuitPython_MotorKit) that handles all the complicated setup for you. All you need to do is import the appropriate class from the library, and then all the features of that class are available for use. 
+Adafruit's written a handy CircuitPython library for the DC Motor and stepper Pi Hat Kit called [Adafruit CircuitPython MotorKit](https://github.com/adafruit/Adafruit_CircuitPython_MotorKit) that handles all the complicated setup for you. All you need to do is import the appropriate class from the library, and then all the features of that class are available for use.
 
 You can use this kit with a Raspberry Pi and Python [thanks to Adafruit_Blinka, our CircuitPython-For-Python combatibility library](https://learn.adafruit.com/circuitpython-on-raspberrypi-linux).
 
 ## Enable I2C
 
-The Adafruit DC and Stepper Motor Pi Hat kit uses I2C to communicate with your Raspberry Pi. 
+The Adafruit DC and Stepper Motor Pi Hat kit uses I2C to communicate with your Raspberry Pi.
 
 ```sh
 sudo raspi-config
@@ -45,20 +45,19 @@ If your default Python is version 3 you may need to run `python` instead. Just m
 
 This will install the Adafruit CircuitPython MotorKit library along with the necessary dependencies.
 
-
 # Configuration Options
 
-| Variable | Default Value | Description |
-| -------- | ------------- | ----------- |
-| `turn_delay` | `0.4` | Time in seconds to run the motors while turning. This setting is in the `[robot]` section. |
-| `straight_delay` | `0.5` | Time in seconds to run the motors while going straight. This setting is in the `[robot]` section. |
-| `day_speed` | `255` | Speed of the robot during the day |
-| `night_speed` | `255` | Speed of the robot during the night |
-| `turning_speed` | `250` | Speed of the robot while turning |
-| `forward` | `[-1,1,-1,1]` | Orientation of the motors while moving forward. If one of your motors is backwards, you can change it here. |
-| `left` | `[1,1,1,1]` | Orientation of the motors while moving left. If one of your motors is backwards, you can change it here. |
-| `slow_for_low_battery` | `false` | Slows the robot down if the battery is low when set to True |
-| `charge_hours` | `3.0` | How many hours to charge for |
-| `discharge_hours` | `8.0` | How many hours to discharge for |
-| `chargeCheckinterval` | `5` | |
-| `chargeIONumber` | `17` | |
+| Variable               | Default Value | Description                                                                                                 |
+| ---------------------- | ------------- | ----------------------------------------------------------------------------------------------------------- |
+| `turn_delay`           | `0.4`         | Time in seconds to run the motors while turning. This setting is in the `[robot]` section.                  |
+| `straight_delay`       | `0.5`         | Time in seconds to run the motors while going straight. This setting is in the `[robot]` section.           |
+| `day_speed`            | `255`         | Speed of the robot during the day                                                                           |
+| `night_speed`          | `255`         | Speed of the robot during the night                                                                         |
+| `turning_speed`        | `250`         | Speed of the robot while turning                                                                            |
+| `forward`              | `[-1,1,-1,1]` | Orientation of the motors while moving forward. If one of your motors is backwards, you can change it here. |
+| `left`                 | `[1,1,1,1]`   | Orientation of the motors while moving left. If one of your motors is backwards, you can change it here.    |
+| `slow_for_low_battery` | `false`       | Slows the robot down if the battery is low when set to True                                                 |
+| `charge_hours`         | `3.0`         | How many hours to charge for                                                                                |
+| `discharge_hours`      | `8.0`         | How many hours to discharge for                                                                             |
+| `chargeCheckinterval`  | `5`           |                                                                                                             |
+| `chargeIONumber`       | `17`          |                                                                                                             |
