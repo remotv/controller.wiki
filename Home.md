@@ -45,30 +45,29 @@ The RasPi will need the following things installed so it can talk to your motors
    | ---------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
    | `owner`          | `YourRemoUsername` | The username you have registered on remo.tv                                                                                                                        |
    | `robot_key`      | `YourRobotAPIKey`  | The API key for your robot that you made on the site.                                                                                                              |
-   | `channel` | | The name of the channel you want the robot to join. This is optional. If the named channel cannot be found, the robot will join the first channel. |
+   | `channel`        |                    | The name of the channel you want the robot to join. This is optional. If the named channel cannot be found, the robot will join the first channel.                 |
    | `turn_delay`     | `0.4`              | Only used by the `motor_hat` and `mdd10`. This changes how long your bot drives for. I suggest you leave this at the default value until after your bot is moving. |
    | `straight_delay` | `0.5`              | Only used by the `motor_hat` and `mdd10`. This changes how long your bot drives for. I suggest you leave this at the default value until after your bot is moving. |
-   
 
-   - `type` should be the hardware type for the motor controller of your bot. Available types are currently
-     - [`adafruit_pwm`](Adafruit-PWM-Servo-Hat)
-     - [`cozmo`](Anki-Cozmo-on-Windows)
-     - [`gopigo2`](GoPiGo2)
-     - [`gopigo3`](GoPiGo3)
-     - [`l298n`](L298N-Dual-Motor-Driver)
-     - [`maestro-serv`](Pololu-Maestro-Servo-Controller)
-     - [`max7219`](MAX7219-SPI-LED-Driver)
-     - [`mc33926`](Pololu-Dual-MC33926-Motor-Driver)
-     - [`mdd10`](Cytron-MDD10-10-Amp-Motor-Driver)
-     - [`motor_hat`](Adafruit-Motor-Hat)
-     - [`motozero`](Motozero-4-Motor-Controller)
-     - [`none`]()
-     - [`owi_arm`](OWI-535-Robotic-Arm)
-     - [`pololu`](Pololu-DRV8835-Dual-Motor-Driver)
-     - [`serial_board`](Serial-Based-Controllers)
-     - [`telly`]()
-     - [`thunderborg`](PiBorg-ThunderBorg-Motor-Driver)
-   - Configure your hardware section. Each type can have their own section in the controller. Look through the file for a section named the same as your hardware controller. If the section exists, read through it and ajust the variables as required.
+- `type` should be the hardware type for the motor controller of your bot. Available types are currently
+  - [`adafruit_pwm`](Adafruit-PWM-Servo-Hat)
+  - [`cozmo`](Anki-Cozmo-on-Windows)
+  - [`gopigo2`](GoPiGo2)
+  - [`gopigo3`](GoPiGo3)
+  - [`l298n`](L298N-Dual-Motor-Driver)
+  - [`maestro-serv`](Pololu-Maestro-Servo-Controller)
+  - [`max7219`](MAX7219-SPI-LED-Driver)
+  - [`mc33926`](Pololu-Dual-MC33926-Motor-Driver)
+  - [`mdd10`](Cytron-MDD10-10-Amp-Motor-Driver)
+  - [`motor_hat`](Adafruit-Motor-Hat)
+  - [`motozero`](Motozero-4-Motor-Controller)
+  - [`none`]()
+  - [`owi_arm`](OWI-535-Robotic-Arm)
+  - [`pololu`](Pololu-DRV8835-Dual-Motor-Driver)
+  - [`serial_board`](Serial-Based-Controllers)
+  - [`telly`]()
+  - [`thunderborg`](PiBorg-ThunderBorg-Motor-Driver)
+- Configure your hardware section. Each type can have their own section in the controller. Look through the file for a section named the same as your hardware controller. If the section exists, read through it and ajust the variables as required.
 
 3. Configure the `[camera]` section.
 
