@@ -127,7 +127,7 @@ sudo raspi-config
 
 `Interfacing Options -> Camera -> Enable` \*
 
-\* _sometimes this didn't work for me and I'd have to do [this](/Raspberry-Pi-Camera-Module#a-note-on-the-raspi-cam-module)._
+\* _sometimes this didn't work for me and I'd have to do [this](Raspberry-Pi-Camera-Module#a-note-on-the-raspi-cam-module)._
 
 For audio feedback I used a loopback device.
 
