@@ -61,6 +61,7 @@ The RasPi will need the following things installed so it can talk to your motors
   - [`mdd10`](Cytron-MDD10-10-Amp-Motor-Driver)
   - [`motor_hat`](Adafruit-Motor-Hat)
   - [`motozero`](Motozero-4-Motor-Controller)
+  - [`mqtt_pub`](MQTT-Publish-Controller)
   - [`none`]()
   - [`owi_arm`](OWI-535-Robotic-Arm)
   - [`pololu`](Pololu-DRV8835-Dual-Motor-Driver)
