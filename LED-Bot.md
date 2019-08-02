@@ -21,7 +21,7 @@ The following hardware is required to make an accurate clone of LED bot.
 #define GREEN 9
 #define BLUE 10
 #define MIN 0
-#define MAX 10
+#define MAX 255
 
 int redVal = 0;
 int greenVal = 0;
