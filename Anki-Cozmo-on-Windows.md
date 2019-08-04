@@ -52,9 +52,7 @@ ffmpeg_location=c://ffmpeg//bin//ffmpeg.exe
 A proper method for changing controls is not yet implemented. You can send a `POST` request to `http://dev.remo.tv:3231/api/controls/make` with a `BEARER` authorization header containing your JWT token. Your token can be found in your browsers `LocalStorage` or you can make another `POST` request documented [here](https://documenter.getpostman.com/view/7535161/S1a34nhU?version=latest#2319b7c3-7415-43e6-a086-c1e1b0c27688). The body of your controls request should have the following structure. This example is designed to work out of the box with the existing Cozmo controls.
 
 ```json
-{
-  "channel_id": "your-channel-id",
-  "buttons": [
+[
     { "label": "Left", "hot_key": "a", "command": "L" },
     { "label": "Right", "hot_key": "d", "command": "R" },
     { "label": "Forward", "hot_key": "w", "command": "F" },
@@ -85,7 +83,6 @@ A proper method for changing controls is not yet implemented. You can send a `PO
     { "label": "Light Cubes", "hot_key": "", "command": "lightcubes" },
     { "label": "Dim Cubes", "hot_key": "", "command": "dimcubes" }
   ]
-}
 ```
 
 ## Cozmo Chat Commands
