@@ -14,7 +14,7 @@ Installing FFMPEG via [homebrew](https://brew.sh) is the easiest way if you have
     ```
 
 # Changes to `controller.conf`
-```py
+```sh
 [camera]
 type = ffmpeg
 camera_device = "YourCameraDeviceOrNumber"
