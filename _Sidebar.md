@@ -34,6 +34,7 @@
 
 - [FFMPEG](FFMPEG)
 - [FFMPEG-arecord](FFMPEG-arecord)
+- [FFMPEG on MacOS](FFMPEG-On-MacOS)
 
 # Text To Speech
 
