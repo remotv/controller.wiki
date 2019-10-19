@@ -1,5 +1,9 @@
 # Remo.tv
 
+## Coming from Let's Robot
+
+If you're coming from Let's Robot, there are a few key things this controller does differently. You can read more about it [here](Transitioning-From-Lets-Robot).
+
 ## Basic Setup
 
 If this is your first time working with a Raspberry Pi or Linux, we recommend following our [initialization tutorial](Initializing-the-Raspberry-Pi) to get started.
