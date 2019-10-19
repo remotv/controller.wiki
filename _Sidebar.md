@@ -2,6 +2,7 @@
 
 # Getting Started
 
+- [Transitioning From LR](Transitioning-From-Lets-Robot)
 - [Initializing the Raspberry Pi](Initializing-the-Raspberry-Pi)
 - [Optional Guided Installation Script](Optional-Guided-Installation-Script)
 
