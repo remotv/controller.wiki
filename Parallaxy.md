@@ -1,4 +1,4 @@
-# Parallaxy Robot, exclusively built by Parallax for Remo.tv!
+# Parallaxy Robot, built by Parallax to work with Remo.tv!
 
 ![](imgs/362afcc-Parallaxy.jpg)
 
