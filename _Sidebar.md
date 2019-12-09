@@ -8,6 +8,8 @@
 
 # Hardware Support
 
+
+- [Official Parallaxy Robot](Parallaxy)
 - [Custom Hardware](Extending-Controller#adding-new-hardware-support)
 - [Raspberry Pi Camera Module](Raspberry-Pi-Camera-Module)
 
