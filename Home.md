@@ -20,7 +20,7 @@ The RasPi will need the following things installed so it can talk to your motors
    sudo apt upgrade -y
    sudo apt install ffmpeg python-serial python-dev libgnutls28-dev espeak python-smbus python-pip git
    ```
-2. Downlaod the remotv controls scripts from GitHub.
+2. Download the remotv controls scripts from GitHub.
    ```sh
    git clone https://github.com/remotv/controller.git ~/remotv
    ```
