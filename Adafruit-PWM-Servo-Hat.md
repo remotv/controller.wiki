@@ -6,19 +6,18 @@ These boards add the capability to control 16 servos with perfect timing. They c
 
 Works with any servo that can be powered by 5V and take 3.3V logic level signals.
 
-The Adafruit 16-Channel 12-bit PWM/Servo HAT or Bonnet will drive up to 16 servos or PWM outputs over I2C with only 2 pins. The on-board PWM controller will drive all 16 channels simultaneously with no additional Raspberry Pi processing overhead. What's more, you can stack up to 62 of them to control up to 992 servos - all with the same 2 pins!
+The Adafruit 16-Channel 12-bit PWM/Servo HAT or Bonnet (or other PCA9685 based hat or bonnet) will drive up to 16 servos or PWM outputs over I2C with only 2 pins. The on-board PWM controller will drive all 16 channels simultaneously with no additional Raspberry Pi processing overhead. What's more, you can stack up to 62 of them to control up to 992 servos - all with the same 2 pins!
 
 # Library Installation
 
-You'll need to install the Adafruit_Blina library that provides the CircuitPython support in Python. This may also require enabling I2C on your platform and veryifying you're running Python 3. [Since each platform is a little different, and Linux changes often, please visit the CircuitPython on Linux guide to get your computer ready](https://learn.adafruit.com/circuitpython-on-raspberrypi-linux)!
+You'll need to install the Adafruit_PCA9685 python model. This may also require enabling I2C. If you are using a Raspberry pi, you can enable I2C in the `Interfacing Options` menu of raspi-config. 
+
+```sudo raspi-config```
 
 Once that's done, from your command line run the following command
 
-```sh
-sudo python3 -m pip install adafruit-circuitpython-servokit
+```sudo python -m pip install Adafruit-PCA9685
 ```
-
-If your default Python is version 3 you may need to run `python` instead. Just make sure you aren't trying to use CircuitPython on Python 2.x, it isn't supported!
 
 # Configuration options
 
