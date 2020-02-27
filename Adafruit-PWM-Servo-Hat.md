@@ -16,7 +16,7 @@ You'll need to install the Adafruit_PCA9685 python model. This may also require 
 
 Once that's done, from your command line run the following command
 
-```sudo python -m pip install Adafruit-PCA9685
+```sudo python -m pip install adafruit-pca9685
 ```
 
 # Configuration options
