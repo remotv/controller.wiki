@@ -36,5 +36,12 @@ The built in support expects continuous rotation servos with mounted wheels on h
 This is the JSON for the supported buttons.
 
 ```json
- [{"label":"left","command":"l","hot_key":"a"},{"label":"back left","command":"bl","hot_key":"q"},{"label":"forward","command":"f","hot_key":"w"},{"label":"back","command":"b","hot_key":"s"},{"label":"back right","command":"br","hot_key":"e"},{"label":"right","command":"r","hot_key":"d"}]
+[
+ {"label":"left","command":"l","hot_key":"a"},
+ {"label":"back left","command":"bl","hot_key":"q"},
+ {"label":"forward","command":"f","hot_key":"w"},
+ {"label":"back","command":"b","hot_key":"s"},
+ {"label":"back right","command":"br","hot_key":"e"},
+ {"label":"right","command":"r","hot_key":"d"}
+]
 ```
