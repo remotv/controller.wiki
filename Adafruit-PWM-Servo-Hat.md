@@ -26,3 +26,15 @@ Once that's done, from your command line run the following command
 | `address`    | `0x40`        | The I2C address of the board                    |
 | `pwm_freq`   | `60`          | The frequency at which to pulse width modulate  |
 | `more_debug` | `False`       | Enables more verbose debugging when set to True |
+
+# Hardware Setup
+
+The built in support expects continuous rotation servos with mounted wheels on header 0 and 1. The right servo should be connected to header 0, and the left header 1. If your robot is steering the wrong direction, try swapping the servo headers.
+
+# Button JSON
+
+This is the JSON for the supported buttons.
+
+```json
+ [{"label":"left","command":"l","hot_key":"a"},{"label":"back left","command":"bl","hot_key":"q"},{"label":"forward","command":"f","hot_key":"w"},{"label":"back","command":"b","hot_key":"s"},{"label":"back right","command":"br","hot_key":"e"},{"label":"right","command":"r","hot_key":"d"}]
+```
