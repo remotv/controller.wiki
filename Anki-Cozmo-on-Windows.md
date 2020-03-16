@@ -1,4 +1,6 @@
-Host Anki Cozmo on Remo.TV from a Windows based computer.
+# Host Anki Cozmo on Remo.TV from a Windows based computer. #
+
+If you are looking for how to setup Cozmo on Linux or MacOS, you can find those instructions [here](Anki-Cozmo-on-MacOS-Linux).
 
 ## Pre-setup
 
@@ -29,18 +31,12 @@ Setup the Cozmo SDK on your computer using their instructions for Windows:
 - http://cozmosdk.anki.com/docs/initial.html#installation
 
 Edit `controller.conf`
-
-```python
-[robot]
-type=cozmo
-
-[tts]
-type=cozmo_tts
-
-[ffmpeg]
-type=none
-ffmpeg_location=c://ffmpeg//bin//ffmpeg.exe
-```
+- Enter your owner, robot_key, etc. from remo.tv
+- change [robot] `type=none` to `type=cozmo`
+- change [tts] `type=none` to `type=cozmo_tts`
+- change [ffmpeg] `type=ffmpeg-arecord` to `type=cozmo_vid`
+- in [ffmpeg] comment out the existing ffmpeg_location and uncomment the windows version below it.
+- Save file as controller.conf
 
 # Starting Cozmo
 
@@ -49,7 +45,7 @@ ffmpeg_location=c://ffmpeg//bin//ffmpeg.exe
 
 ## Update the Remo.TV robot configuration to have these custom controls:
 
-A proper method for changing controls is not yet implemented. You can send a `POST` request to `http://dev.remo.tv:3231/api/controls/make` with a `BEARER` authorization header containing your JWT token. Your token can be found in your browsers `LocalStorage` or you can make another `POST` request documented [here](https://documenter.getpostman.com/view/7535161/S1a34nhU?version=latest#2319b7c3-7415-43e6-a086-c1e1b0c27688). The body of your controls request should have the following structure. This example is designed to work out of the box with the existing Cozmo controls.
+Open your robots page on Remo.TV, click the `(edit buttons)` link just below the robot controls. Copy the controls json for below, and paste it into the edit window, overwriting the existing code. Click the `Upload` button to save the new controls. This example is designed to work out of the box with the existing Cozmo controls.
 
 ```json
 [
