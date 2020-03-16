@@ -1,4 +1,6 @@
-Host Anki Cozmo on remo.tv
+# Host Anki Cozmo on remo.tv #
+
+If you are looking for how to setup Cozmo on Windows, you can find those instructions [here](Anki-Cozmo-on-Windows).
 
 ## Pre-setup
 
@@ -14,12 +16,12 @@ Setup the Cozmo SDK on your computer using their instructions:
 
 - http://cozmosdk.anki.com/docs/initial.html#installation
 
-Edit `controller.conf`
+Edit `controller.sample.conf`
 
 - Enter your owner, robot_key, etc. from remo.tv
 - change [robot] `type=none` to `type=cozmo`
 - change [tts] `type=none` to `type=cozmo_tts`
-- change [ffmpeg] `type=ffmpeg-arecord` to `type=none`
+- change [ffmpeg] `type=ffmpeg-arecord` to `type=cozmo_vid`
 - Save file as controller.conf
 
 ## Install ffmpeg:
@@ -76,12 +78,10 @@ sudo apt install screen
 
 ## Update the Remo.TV robot configuration to have these custom controls:
 
-A proper method for changing controls is not yet implemented. You can send a `POST` request to `http://dev.remo.tv:3231/api/controls/make` with a `BEARER` authorization header containing your JWT token. Your token can be found in your browsers `LocalStorage` or you can make another `POST` request documented [here](https://documenter.getpostman.com/view/7535161/S1a34nhU?version=latest#2319b7c3-7415-43e6-a086-c1e1b0c27688). The body of your controls request should have the following structure. This example is designed to work out of the box with the existing Cozmo controls.
+Open your robots page on Remo.TV, click the `(edit buttons)` link just below the robot controls. Copy the controls json for below, and paste it into the edit window, overwriting the existing code. Click the `Upload` button to save the new controls. This example is designed to work out of the box with the existing Cozmo controls.
 
 ```json
-{
-  "channel_id": "your-channel-id",
-  "buttons": [
+[
     { "label": "Left", "hot_key": "a", "command": "l" },
     { "label": "Right", "hot_key": "d", "command": "r" },
     { "label": "Forward", "hot_key": "w", "command": "f" },
@@ -111,8 +111,7 @@ A proper method for changing controls is not yet implemented. You can send a `PO
     { "label": "Sing Song", "hot_key": "", "command": "singsong" },
     { "label": "Light Cubes", "hot_key": "", "command": "lightcubes" },
     { "label": "Dim Cubes", "hot_key": "", "command": "dimcubes" }
-  ]
-}
+]
 ```
 
 ## Cozmo Chat Commands
