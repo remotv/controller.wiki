@@ -1,5 +1,3 @@
-# MBot
-
 This is the guide for [mbot](https://www.makeblock.com/mbot) and connecting it to remo.tv
 
 **Please note, I am not responsible for any technical errors during this process, and may not be able to provide support. You can still contact me on the remo.tv discord at: @sticks#0001**
