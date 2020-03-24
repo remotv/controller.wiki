@@ -19,9 +19,9 @@ After that's done, find a place for the pi, camera, speaker, mbot core board, an
 
 A wiring diagram is below for battery:
 
-- Battery->Bot: Connected to Cam
-- Battery->Bot: Connected to Speaker
-- Battery->Bot: Connected to mbot bord (not USB, 4 AA bats)
+- Battery -> Bot: Connected to Cam
+- Battery -> Bot: Connected to Speaker
+- Battery -> Bot: Connected to mbot board (not USB, 4 AA bats)
 
 The wiring diagram is below for connections to pi and mcore board:
 
@@ -38,7 +38,7 @@ The robot type must be `serial_board`.
 The following code must be flashed to the board with the mbot software.
 
 ```cpp
-// RemoTV Controler for mbot
+// RemoTV Controller for mbot
 // Code used: Dan's handler,mblock init things
 // compiled and published by sticks
 // helpers: H2020,Dan,Brooke
