@@ -1,6 +1,6 @@
 # Transitioning From Let's Robot
 
-Let's start with the config file since that's what the Remocaster likely interacts with the most.
+If your robot previously worked on Let's Robot, it will work on Remo. After you have cloned this controller, you should edit or replace your `start_robot` file with the one provided with this controller. 
 
 ## Config
 You may find that copying your old config file may not work with this new controller. It's recommended to start fresh with the new file. Here's what's changed:
