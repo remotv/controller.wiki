@@ -22,9 +22,11 @@ In fact, **you can even stack multiple Motor HATs**, up to 32 of them, for contr
 
 # Installing the software
 
-Adafruit's written a handy CircuitPython library for the DC Motor and stepper Pi Hat Kit called [Adafruit CircuitPython MotorKit](https://github.com/adafruit/Adafruit_CircuitPython_MotorKit) that handles all the complicated setup for you. All you need to do is import the appropriate class from the library, and then all the features of that class are available for use.
-
-You can use this kit with a Raspberry Pi and Python [thanks to Adafruit_Blinka, our CircuitPython-For-Python combatibility library](https://learn.adafruit.com/circuitpython-on-raspberrypi-linux).
+Run the following commands to install the correct library. Do NOT use the installation instructions from the adafruit site for the circuit city libraries.
+```
+cd /usr/local/src && sudo git clone https://github.com/adafruit/Adafruit-Motor-HAT-Python-Library.git
+cd /usr/local/src/Adafruit-Motor-HAT-Python-Library && sudo python setup.py install
+```
 
 ## Enable I2C
 
@@ -34,17 +36,6 @@ The Adafruit DC and Stepper Motor Pi Hat kit uses I2C to communicate with your R
 sudo raspi-config
 Interfacing Options -> I2C -> Enable
 ```
-
-Once that's done, from your command line run the following command:
-
-```sh
-sudo python3 -m pip install adafruit-circuitpython-motorkit
-```
-
-If your default Python is version 3 you may need to run `python` instead. Just make sure you aren't trying to use CircuitPython on Python 2.x, it isn't supported!
-
-This will install the Adafruit CircuitPython MotorKit library along with the necessary dependencies.
-
 # Configuration Options
 
 | Variable               | Default Value | Description                                                                                                 |
