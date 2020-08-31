@@ -1,5 +1,10 @@
 # Remo.tv
 
+
+# This wiki is officially deprecated. All documentation should be viewed at https://docs.remo.tv
+
+
+
 ## Coming from Let's Robot
 
 If you're coming from Let's Robot, there are a few key things this controller does differently. You can read more about it [here](Transitioning-From-Lets-Robot).
