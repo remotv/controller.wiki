@@ -119,17 +119,7 @@ int threshold(int val) {
 
 # Controller Configuration
 
-I use an old raspicam module, and no microphone.
-
-```
-sudo raspi-config
-```
-
-`Interfacing Options -> Camera -> Enable` \*
-
-\* _sometimes this didn't work for me and I'd have to do [this](Raspberry-Pi-Camera-Module#a-note-on-the-raspi-cam-module)._
-
-For audio feedback I used a loopback device.
+I don't use a microphone for LEDBot. A loopback is enabled instead.
 
 ```sh
 sudo modprobe snd-aloop
