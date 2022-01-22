@@ -176,4 +176,4 @@ Once all the wheels are spinning in the correct direction, you should take it fo
 
 Congratulations, you are now a Remocaster on remo.tv. Grab your self some Pepsi and a plate of sketti with John Madden, as you are now live on the internet with a telepresence robot controlled by people from all over the globe.
 
-_Written by S.A. Youngblood (Chad (@BigScot#5715)), adapted for remo by Brooke Morrison (@(she)eter\_mcbee#0420)._
+_Written by S.A. Youngblood (Chad (@BigScot#5715)), adapted for remo by Brooke Morrison (@brookee#8030)._
