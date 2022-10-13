@@ -12,16 +12,16 @@ def setup(robot_config):
 def move(args):
   command=args['button']['command']
 
-  if command == 'F':
+  if command == 'f':
     # Your hardware movement code for forward goes here
     return
-  elif command == 'B':
+  elif command == 'b':
     # Your hardware movement code for backwards goes here
     return
-  elif command == 'L':
+  elif command == 'l':
     # Your hardware movement code for left goes here
     return
-  elif command == 'R':
+  elif command == 'r':
     # Your hardware movement code for right goes here
     return
   return
